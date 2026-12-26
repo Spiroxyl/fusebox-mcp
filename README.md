@@ -1,8 +1,19 @@
 # FuseBox
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Spiroxyl/fusebox-mcp/blob/main/LICENSE)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Release v0.2.0](https://img.shields.io/badge/Release-v0.2.0-orange)](https://github.com/Spiroxyl/fusebox-mcp/releases/tag/v0.2.0)
+[![TypeScript](https://img.shields.io/badge/TypeScript-ESM-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
 A 1-line MCP proxy that trims noisy tool outputs by 90%+, kills runaway agent loops, caps spend, and prints per-PR cost receipts.
 
 Zero Docker, zero cloud services, local-first SQLite via Node.js 22+ `node:sqlite`, MIT licensed.
+
+## Try it now (no global install)
+
+```bash
+npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- <your-mcp-command>
+```
 
 ## Why FuseBox?
 
@@ -25,14 +36,14 @@ Zero Docker, zero cloud services, local-first SQLite via Node.js 22+ `node:sqlit
 
 ## 3-Line Setup
 
-Wrap any existing stdio MCP server by placing `npx -y fusebox wrap --max-spend 1.00 --` in front of its command.
+Wrap any existing stdio MCP server by placing `npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 --` in front of its command.
 
 ### T3 Code
 
 ```json
 {
   "command": "npx",
-  "args": ["-y", "fusebox", "wrap", "--max-spend", "1.00", "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "."]
+  "args": ["-y", "github:Spiroxyl/fusebox-mcp", "wrap", "--max-spend", "1.00", "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "."]
 }
 ```
 
@@ -40,7 +51,7 @@ Wrap any existing stdio MCP server by placing `npx -y fusebox wrap --max-spend 1
 
 ```bash
 agy mcp add fusebox-fs -- \
-  npx -y fusebox wrap --max-spend 1.00 -- \
+  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -48,7 +59,7 @@ agy mcp add fusebox-fs -- \
 
 ```bash
 claude mcp add fusebox-fs -- \
-  npx -y fusebox wrap --max-spend 1.00 -- \
+  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -56,7 +67,7 @@ claude mcp add fusebox-fs -- \
 
 ```bash
 codex mcp add fusebox-fs -- \
-  npx -y fusebox wrap --max-spend 1.00 -- \
+  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -90,13 +101,15 @@ Generate a copy-pasteable PR comment card with `fusebox report --markdown`:
 
 <sub>Generated locally by FuseBox v0.2.0 (`fusebox report --markdown`)</sub>
 
-See [examples/fusebox-receipt.yml](examples/fusebox-receipt.yml) for a minimal GitHub Actions workflow that creates or updates a sticky PR comment with this receipt.
+See [examples/fusebox-receipt.yml](https://github.com/Spiroxyl/fusebox-mcp/blob/main/examples/fusebox-receipt.yml) for a minimal GitHub Actions workflow that creates or updates a sticky PR comment with this receipt.
 
 ## Local Development & Demo
 
 Requires Node.js 22+.
 
 ```bash
+git clone https://github.com/Spiroxyl/fusebox-mcp.git
+cd fusebox-mcp
 npm install
 npm run build
 npm run demo
@@ -104,6 +117,8 @@ npm run demo
 
 `npm run demo` runs an isolated end-to-end test against a temporary SQLite database in `os.tmpdir()` (leaving `~/.fusebox/fusebox.db` untouched) covering output trimming, buried error preservation, `fusebox_read_saved_output`, the incrementing `#4`/`#5` loop breaker, spend-cap blocking, 0-call probe filtering (`--all`), ASCII/Markdown/JSON reports, Windows `.cmd` resolution, and `fusebox reset`.
 
+Report bugs or request features in [GitHub Issues](https://github.com/Spiroxyl/fusebox-mcp/issues), or browse [Releases](https://github.com/Spiroxyl/fusebox-mcp/releases).
+
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/Spiroxyl/fusebox-mcp/blob/main/LICENSE)

@@ -1,7 +1,15 @@
 {
-  "name": "fusebox",
+  "name": "fusebox-mcp",
   "version": "0.2.0",
   "description": "A 1-line MCP proxy that trims noisy tool outputs by 90%+, kills runaway agent loops, caps spend, and prints per-PR cost receipts.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Spiroxyl/fusebox-mcp.git"
+  },
+  "homepage": "https://github.com/Spiroxyl/fusebox-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Spiroxyl/fusebox-mcp/issues"
+  },
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -27,7 +35,8 @@
     "node": ">=22.0.0"
   },
   "bin": {
-    "fusebox": "./dist/cli.js"
+    "fusebox": "./dist/cli.js",
+    "fusebox-mcp": "./dist/cli.js"
   },
   "scripts": {
     "dev": "tsx src/cli.ts",
@@ -35,6 +44,7 @@
     "typecheck": "tsc --noEmit",
     "demo": "tsx scripts/demo.ts",
     "report": "tsx src/cli.ts report",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
