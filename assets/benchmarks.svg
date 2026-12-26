@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 344" width="880" height="344" role="img" aria-label="FuseBox Verified Token Savings: 95.4% to 99.4% trimmed across real-world workloads">
+  <defs>
+    <linearGradient id="accentTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="savedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0B1218" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="343" rx="16" />
+    </clipPath>
+    <clipPath id="bar1"><rect x="320" y="109" width="420" height="16" rx="8" /></clipPath>
+    <clipPath id="bar2"><rect x="320" y="165" width="420" height="16" rx="8" /></clipPath>
+    <clipPath id="bar3"><rect x="320" y="221" width="420" height="16" rx="8" /></clipPath>
+    <clipPath id="bar4"><rect x="320" y="277" width="420" height="16" rx="8" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="880" height="344" fill="url(#bgGlow)" />
+    <rect x="0" y="0" width="880" height="3" fill="url(#accentTop)" />
+
+    <!-- Subtle horizontal hairlines -->
+    <line x1="36" y1="88" x2="844" y2="88" stroke="#21262D" stroke-width="1" />
+    <line x1="36" y1="146" x2="844" y2="146" stroke="#161B22" stroke-width="1" />
+    <line x1="36" y1="202" x2="844" y2="202" stroke="#161B22" stroke-width="1" />
+    <line x1="36" y1="258" x2="844" y2="258" stroke="#161B22" stroke-width="1" />
+    <line x1="36" y1="308" x2="844" y2="308" stroke="#21262D" stroke-width="1" />
+
+    <!-- Header -->
+    <circle cx="42" cy="40" r="4.5" fill="#F59E0B" />
+    <text x="56" y="44" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">FUSEBOX · VERIFIED TOKEN SAVINGS</text>
+    <text x="36" y="69" fill="#8B949E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Estimated tokens before vs. after FuseBox trimming (default --max-chars 4000)</text>
+
+    <rect x="646" y="26" width="198" height="26" rx="13" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <text x="745" y="43" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">95–99% TRIMMED · LOCAL</text>
+
+    <!-- Row 1: 80KB Minified JSON -->
+    <text x="36" y="116" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">80KB Minified JSON</text>
+    <text x="36" y="134" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">20,034 → 130 tokens</text>
+    <rect x="320" y="109" width="420" height="16" rx="8" fill="#161B22" />
+    <g clip-path="url(#bar1)">
+      <rect x="320" y="109" width="4" height="16" fill="#F59E0B" />
+      <rect x="326" y="109" width="414" height="16" fill="url(#savedGrad)" />
+    </g>
+    <text x="844" y="122" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700">-99.4%</text>
+
+    <!-- Row 2: package-lock.json Read -->
+    <text x="36" y="172" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">package-lock.json Read</text>
+    <text x="36" y="190" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">18,049 → 548 tokens</text>
+    <rect x="320" y="165" width="420" height="16" rx="8" fill="#161B22" />
+    <g clip-path="url(#bar2)">
+      <rect x="320" y="165" width="13" height="16" fill="#F59E0B" />
+      <rect x="335" y="165" width="405" height="16" fill="url(#savedGrad)" />
+    </g>
+    <text x="844" y="178" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700">-97.0%</text>
+
+    <!-- Row 3: Playwright HN Snapshot -->
+    <text x="36" y="228" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Playwright HN Snapshot</text>
+    <text x="36" y="246" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">10,757 → 422 tokens</text>
+    <rect x="320" y="221" width="420" height="16" rx="8" fill="#161B22" />
+    <g clip-path="url(#bar3)">
+      <rect x="320" y="221" width="16" height="16" fill="#F59E0B" />
+      <rect x="338" y="221" width="402" height="16" fill="url(#savedGrad)" />
+    </g>
+    <text x="844" y="234" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700">-96.1%</text>
+
+    <!-- Row 4: 1,000-Line Build Log -->
+    <text x="36" y="284" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">1,000-Line Build Log</text>
+    <text x="36" y="302" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">19,509 → 890 tokens · error kept</text>
+    <rect x="320" y="277" width="420" height="16" rx="8" fill="#161B22" />
+    <g clip-path="url(#bar4)">
+      <rect x="320" y="277" width="19" height="16" fill="#F59E0B" />
+      <rect x="341" y="277" width="399" height="16" fill="url(#savedGrad)" />
+    </g>
+    <text x="844" y="290" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700">-95.4%</text>
+
+    <!-- Footer Legend -->
+    <rect x="36" y="321" width="10" height="10" rx="3" fill="#F59E0B" />
+    <text x="52" y="330" fill="#8B949E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Sent to LLM</text>
+
+    <rect x="138" y="321" width="10" height="10" rx="3" fill="#10B981" />
+    <text x="154" y="330" fill="#8B949E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Trimmed &amp; saved locally</text>
+
+    <text x="844" y="330" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Reproduce: npm run benchmark</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="343" rx="16" fill="none" stroke="#30363D" stroke-width="1" />
+</svg>
