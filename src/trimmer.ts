@@ -4,7 +4,8 @@ import path from "node:path";
 import type { CallToolResult } from "@modelcontextprotocol/sdk/types.js";
 
 export const DEFAULT_MAX_CHARS = 4000;
-export const ERROR_LINE_REGEX = /error|fail|exception|traceback/i;
+export const ERROR_LINE_REGEX =
+  /error|fail|exception|traceback|fatal|panic|econnrefused|econnreset|etimedout|enoent|eacces|enotfound/i;
 const HEAD_LINES = 20;
 const TAIL_LINES = 20;
 const MAX_ERROR_LINES = 20;

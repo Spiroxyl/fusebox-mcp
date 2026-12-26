@@ -1,5 +1,6 @@
 # FuseBox
 
+[![CI](https://github.com/Spiroxyl/fusebox-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Spiroxyl/fusebox-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Spiroxyl/fusebox-mcp/blob/main/LICENSE)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Release v0.2.0](https://img.shields.io/badge/Release-v0.2.0-orange)](https://github.com/Spiroxyl/fusebox-mcp/releases/tag/v0.2.0)
@@ -102,6 +103,17 @@ Generate a copy-pasteable PR comment card with `fusebox report --markdown`:
 <sub>Generated locally by FuseBox v0.2.0 (`fusebox report --markdown`)</sub>
 
 See [examples/fusebox-receipt.yml](https://github.com/Spiroxyl/fusebox-mcp/blob/main/examples/fusebox-receipt.yml) for a minimal GitHub Actions workflow that creates or updates a sticky PR comment with this receipt.
+
+## Verify it yourself
+
+Zero external test runners or Docker required — tests use Node's built-in `node:test` and `node:assert/strict`:
+
+```bash
+npm run build
+npm test
+npm run demo
+npm run benchmark
+```
 
 ## Local Development & Demo
 

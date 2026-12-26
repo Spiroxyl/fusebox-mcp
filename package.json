@@ -42,7 +42,9 @@
     "dev": "tsx src/cli.ts",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/*.test.ts\"",
     "demo": "tsx scripts/demo.ts",
+    "benchmark": "tsx scripts/benchmark.ts",
     "report": "tsx src/cli.ts report",
     "prepare": "npm run build",
     "prepublishOnly": "npm run build"
