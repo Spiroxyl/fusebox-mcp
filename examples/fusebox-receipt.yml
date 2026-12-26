@@ -26,7 +26,7 @@ jobs:
         env:
           FUSEBOX_DB_PATH: ${{ github.workspace }}/.fusebox/fusebox.db
         run: |
-          npx --yes github:Spiroxyl/fusebox-mcp report --markdown > receipt.md
+          npx --yes @spiroxyl/fusebox-mcp report --markdown > receipt.md
           cat receipt.md
 
       - name: Post or update PR comment

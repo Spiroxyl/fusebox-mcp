@@ -34,7 +34,7 @@
 Wrap any stdio MCP server in one line — no global install, no config files, no Docker:
 
 ```bash
-npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- <your-mcp-command>
+npx -y @spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- <your-mcp-command>
 ```
 
 ---
@@ -126,14 +126,14 @@ flowchart LR
 
 ## Client Setup
 
-Wrap any existing stdio MCP server in 3 lines by placing `npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 --` before its command.
+Wrap any existing stdio MCP server in 3 lines by placing `npx -y @spiroxyl/fusebox-mcp wrap --max-spend 1.00 --` before its command.
 
 ### T3 Code
 
 ```json
 {
   "command": "npx",
-  "args": ["-y", "github:Spiroxyl/fusebox-mcp", "wrap", "--max-spend", "1.00", "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "."]
+  "args": ["-y", "@spiroxyl/fusebox-mcp", "wrap", "--max-spend", "1.00", "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "."]
 }
 ```
 
@@ -141,7 +141,7 @@ Wrap any existing stdio MCP server in 3 lines by placing `npx -y github:Spiroxyl
 
 ```bash
 agy mcp add fusebox-fs -- \
-  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
+  npx -y @spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -149,7 +149,7 @@ agy mcp add fusebox-fs -- \
 
 ```bash
 claude mcp add fusebox-fs -- \
-  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
+  npx -y @spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -157,7 +157,7 @@ claude mcp add fusebox-fs -- \
 
 ```bash
 codex mcp add fusebox-fs -- \
-  npx -y github:Spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
+  npx -y @spiroxyl/fusebox-mcp wrap --max-spend 1.00 -- \
   npx -y @modelcontextprotocol/server-filesystem .
 ```
 
