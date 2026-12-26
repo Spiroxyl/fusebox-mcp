@@ -1,0 +1,49 @@
+{
+  "name": "fusebox",
+  "version": "0.2.0",
+  "description": "A 1-line MCP proxy that trims noisy tool outputs by 90%+, kills runaway agent loops, caps spend, and prints per-PR cost receipts.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "proxy",
+    "cli",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "token-optimization",
+    "cost-control",
+    "circuit-breaker",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "fusebox": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx scripts/demo.ts",
+    "report": "tsx src/cli.ts report",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^7.1.0"
+  }
+}
